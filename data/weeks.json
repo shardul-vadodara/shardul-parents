@@ -451,7 +451,7 @@
     "week": 20,
     "start_date": "2026-10-26",
     "end_date": "2026-11-01",
-    "title_gu": "શરદ પૂનમની શાંતિ, ગણેશની વિઘ્નહર્તા શક્તિ અને સરદારની રાષ્ટ્ર-એકતા: સંકલ્પ-સાધનાની સપ્તાહ-યાત્રા",
+    "title_gu": "સંસ્કાર અને સદાચાર (વેકેશન પૂર્વે)",
     "groups": {
       "mrigendra_pundarik": {
         "files": [
@@ -474,6 +474,38 @@
           {
             "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
             "path": "files/week20_savaj_kesari.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "week": 24,
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-20",
+    "title_gu": "વિવાહ પંચમી, ધનુ સંક્રાંતિ અને ગીતા જયંતી: હેમંત ઋતુમાં હસ્ત-કૌશલ્ય અને એકાગ્રતાની સપ્તાહ-યાત્રા",
+    "groups": {
+      "mrigendra_pundarik": {
+        "files": [
+          {
+            "label_gu": "માર્ગદર્શિકા PDF",
+            "path": "files/week24_mrigendra_pundarik.pdf"
+          },
+          {
+            "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
+            "path": "files/week24_mrigendra_pundarik.png"
+          }
+        ]
+      },
+      "savaj_kesari": {
+        "files": [
+          {
+            "label_gu": "માર્ગદર્શિકા PDF",
+            "path": "files/week24_savaj_kesari.pdf"
+          },
+          {
+            "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
+            "path": "files/week24_savaj_kesari.png"
           }
         ]
       }
