@@ -483,7 +483,7 @@
     "week": 24,
     "start_date": "2026-12-14",
     "end_date": "2026-12-20",
-    "title_gu": "વિવાહ પંચમી, ધનુ સંક્રાંતિ અને ગીતા જયંતી: હેમંત ઋતુમાં હસ્ત-કૌશલ્ય અને એકાગ્રતાની સપ્તાહ-યાત્રા",
+    "title_gu": "હસ્ત ઉદ્યોગ અને એકાગ્રતા",
     "groups": {
       "mrigendra_pundarik": {
         "files": [
@@ -506,6 +506,38 @@
           {
             "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
             "path": "files/week24_savaj_kesari.png"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "week": 25,
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-27",
+    "title_gu": "દત્ત જયંતી, રાષ્ટ્રીય ગણિત દિવસ અને કિસાન દિવસ: હેમંત ઋતુની ગુરુ-જ્ઞાન-કૃતજ્ઞતા સપ્તાહ-યાત્રા",
+    "groups": {
+      "mrigendra_pundarik": {
+        "files": [
+          {
+            "label_gu": "માર્ગદર્શિકા PDF",
+            "path": "files/week25_mrigendra_pundarik.pdf"
+          },
+          {
+            "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
+            "path": "files/week25_mrigendra_pundarik.png"
+          }
+        ]
+      },
+      "savaj_kesari": {
+        "files": [
+          {
+            "label_gu": "માર્ગદર્શિકા PDF",
+            "path": "files/week25_savaj_kesari.pdf"
+          },
+          {
+            "label_gu": "માર્ગદર્શિકા ચિત્ર (PNG)",
+            "path": "files/week25_savaj_kesari.png"
           }
         ]
       }
